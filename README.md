@@ -1,4 +1,4 @@
-# OSUM V4
+# OSUM
 Oregon Small Urban Model
 
 Alex Bettinardi
